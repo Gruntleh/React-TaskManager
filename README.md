@@ -17,21 +17,32 @@ npm run dev
 If using example .env files open your browser to http://localhost:5173 to view the app.
 
 ## ROUTES ##
-#### / : Home
-#### /alltasks : View all tasks
-#### /addtasks : Add a task
-#### /modtasks : Modify a task by ID
+ / : Home
+
+/alltasks : View all tasks
+
+/addtasks : Add a task
+/modtasks : Modify a task by ID
 
 ## API ROUTES
+
 ### Get
-#### /api/tasks/ - Every task
-#### /api/tasks/:id - One task
+
+/api/tasks/ - Every task
+
+/api/tasks/:id - One task
+
 ### Post
-#### /api/tasks/ - Create a task
+
+/api/tasks/ - Create a task
+
 ### Put
-#### /api/tasks/:id - Update a task
+
+/api/tasks/:id - Update a task
+
 ### Delete
-#### /api/tasks/:id - Delete a task
+
+/api/tasks/:id - Delete a task
 
 ## One difficulty ##
 
