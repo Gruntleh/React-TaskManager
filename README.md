@@ -5,7 +5,7 @@ Use the app to add, modify and track tasks.
 ## SETUP / RUN INSTRUCTIONS ##
 Download and extract the app. Open React-TaskManager folder in VS code. 
 
-Create and set the .env files to your wanted database and port or use the example files with a local mongo DB by deleting .example.
+Create and set the .env files to your wanted database and port or use the example files with a local mongo DB by deleting .example and creating DB TaskManager.
 
 Open a terminal for client folder and a seperate terminal for task-api folder.
 
