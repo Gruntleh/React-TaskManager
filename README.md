@@ -24,3 +24,4 @@ If using example .env files open your browser to http://localhost:5173 to view t
 
 Making an app design that doesn't making modifying tasks redundant or clumsy ex. Should you be able to modify tasks on the view all tasks page?
 
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/fa170fa1-0339-4360-9ac8-0b07e3d57675" />
