@@ -22,6 +22,7 @@ If using example .env files open your browser to http://localhost:5173 to view t
 /alltasks : View all tasks
 
 /addtasks : Add a task
+
 /modtasks : Modify a task by ID
 
 ## API ROUTES
