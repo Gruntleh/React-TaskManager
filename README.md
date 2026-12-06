@@ -8,5 +8,19 @@ Set the .env files to your wanted database and port or use the example files wit
 Open a terminal for client folder and a seperate terminal for task-api folder.
 
 In both terminals run: 
-npm install \n
+npm install, 
 npm run dev
+
+
+If using example .env files open your browser to http://localhost:5173 to view the app.
+
+## ROUTES ##
+/ : Home
+/alltasks : View all tasks
+/addtasks : Add a task
+/modtasks : Modify a task by ID
+
+## One difficulty ##
+
+Making an app design that doesn't making modifying tasks redundant or clumsy ex. Should you be able to modify tasks on the view all tasks page?
+
