@@ -47,7 +47,7 @@ If using example .env files open your browser to http://localhost:5173 to view t
 
 ## One difficulty ##
 
-Making an app design that doesn't making modifying tasks redundant or clumsy ex. Should you be able to modify tasks on the view all tasks page?
+Creating an app design that doesn't make modifying tasks redundant or clumsy ex. Should you be able to modify tasks on the view all tasks page?
 
 ### Home Page
 
