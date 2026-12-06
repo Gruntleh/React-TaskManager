@@ -8,5 +8,5 @@ Set the .env files to your wanted database and port or use the example files wit
 Open a terminal for client folder and a seperate terminal for task-api folder.
 
 In both terminals run: 
-npm install
+npm install \n
 npm run dev
