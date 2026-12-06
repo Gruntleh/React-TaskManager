@@ -22,6 +22,17 @@ If using example .env files open your browser to http://localhost:5173 to view t
 #### /addtasks : Add a task
 #### /modtasks : Modify a task by ID
 
+## API ROUTES
+### Get
+#### /api/tasks/ - Every task
+#### /api/tasks/:id - One task
+### Post
+#### /api/tasks/ - Create a task
+### Put
+#### /api/tasks/:id - Update a task
+### Delete
+#### /api/tasks/:id - Delete a task
+
 ## One difficulty ##
 
 Making an app design that doesn't making modifying tasks redundant or clumsy ex. Should you be able to modify tasks on the view all tasks page?
